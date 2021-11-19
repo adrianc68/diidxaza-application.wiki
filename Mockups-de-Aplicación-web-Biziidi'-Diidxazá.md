@@ -1,0 +1,2 @@
+Los Mackups son prototipos realizados para la aplicación web Biziidi' Diidxazá.
+[Link para visualizar los Mackups](https://www.figma.com/file/JfYjf2ilkjjX7xayJ4nm5o/Sistema-Web-Biziidi'-Diidxaz%C3%A1?node-id=0%3A1)
