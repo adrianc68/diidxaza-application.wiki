@@ -4,6 +4,8 @@
 
 * [Pautas de control de cambios](https://github.com/adrianc68/diidxaza-application/wiki/Pautas-de-control-de-cambios)
 
-* [Flujo de liberación de código]()
+* [Flujo de liberación de código](https://github.com/adrianc68/diidxaza-application/wiki/Flujo-de-liberaci%C3%B3n-de-c%C3%B3digo)
 
 * [Alcance]()
+
+* [Mockups]()
