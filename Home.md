@@ -8,4 +8,4 @@
 
 * [Alcance](https://github.com/adrianc68/diidxaza-application/wiki/Alcance)
 
-* [Mockups]()
+* [Mockups](https://github.com/adrianc68/diidxaza-application/wiki/Mockups-de-Aplicaci%C3%B3n-web-Biziidi'-Diidxaz%C3%A1)
